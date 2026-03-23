@@ -152,18 +152,6 @@ export default function App() {
           </div>
         </button>
 
-        {/* Footer Info */}
-        <div className="pt-12 grid grid-cols-2 gap-8 w-full">
-          <div className="p-4 rounded-2xl bg-[#e0e0e0] shadow-[6px_6px_12px_#bebebe,-6px_-6px_12px_#ffffff] text-center">
-            <p className="text-[10px] uppercase tracking-tighter text-slate-400 font-bold">Brightness</p>
-            <p className="text-lg font-mono text-slate-700">{isOn ? '85%' : '0%'}</p>
-          </div>
-          <div className="p-4 rounded-2xl bg-[#e0e0e0] shadow-[6px_6px_12px_#bebebe,-6px_-6px_12px_#ffffff] text-center">
-            <p className="text-[10px] uppercase tracking-tighter text-slate-400 font-bold">Energy</p>
-            <p className="text-lg font-mono text-slate-700">{isOn ? '12W' : '0W'}</p>
-          </div>
-        </div>
-
       </div>
     </div>
   );
