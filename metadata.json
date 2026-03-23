@@ -1,0 +1,5 @@
+{
+  "name": "Neomorphic LED Switch",
+  "description": "A sleek neomorphic switch for controlling a virtual LED light with smooth animations.",
+  "requestFramePermissions": []
+}

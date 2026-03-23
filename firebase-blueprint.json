@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "LEDState": {
+      "title": "LED State",
+      "description": "Represents the current state of the LED light.",
+      "type": "object",
+      "properties": {
+        "isOn": {
+          "type": "boolean",
+          "description": "Whether the LED is currently on or off."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the state was last updated."
+        }
+      },
+      "required": ["isOn", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/settings/led": {
+      "schema": "LEDState",
+      "description": "The global setting for the LED light state."
+    }
+  }
+}
